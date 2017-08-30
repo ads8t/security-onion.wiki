@@ -1,56 +1,53 @@
-# summary Table of Contents
-# sidebar NonExistantSidebar
+## Getting Started ##
+  * [Introduction](IntroductionToSecurityOnion.md)
+  * [Hardware Requirements](Hardware.md)
+  * [Download/Install](Installation.md)
+  * [Booting Issues](TroubleBooting.md)
+  * [After Installation](PostInstallation.md)
+  * [CapME Authentication](CapMeAuthentication.md)
+  * [UTC and Time Zones](TimeZones.md)
+  * [Updating](Upgrade.md)
+  * [VirtualBox Walkthrough](IntroductionWalkthrough.md)
+  * [Videos](Videos.md)
 
-==Getting Started==
-  * [IntroductionToSecurityOnion Introduction]
-  * [Hardware Hardware Requirements]
-  * [Installation Download/Install]
-  * [TroubleBooting Booting Issues]
-  * [PostInstallation After Installation]
-  * [CapMeAuthentication CapME Authentication]
-  * [TimeZones UTC and Time Zones]
-  * [Upgrade Updating]
-  * [IntroductionWalkthrough VirtualBox Walkthrough]
-  * [Videos]
+## Customizing for your network ##
+  * [Network Configuration](NetworkConfiguration.md)
+  * [Proxy Configuration](Proxy.md)
+  * [Firewall/Hardening](Firewall.md)
+  * [Email Configuration](Email.md)
+  * [Integrating with other systems](ThirdPartyIntegration.md)
+  * [Changing IP Addresses](ChangingIPAddress.md)
 
-==Customizing for your network==
-  * [NetworkConfiguration Network Configuration]
-  * [Proxy Proxy Configuration]
-  * [Firewall Firewall/Hardening]
-  * [Email Email Configuration]
-  * [ThirdPartyIntegration Integrating with other systems]
-  * [ChangingIPAddress Changing IP Addresses]
+## Tuning ##
+  * [Managing Alerts](ManagingAlerts.md)
+  * [Adding Local Rules](AddingLocalRules.md)
+  * [Disabling Processes](DisablingProcesses.md)
+  * [Filtering with BPF](BPF.md)
+  * [Adjusting PF\_RING for traffic](PF_RING.md)
+  * [MySQL Tuning](MySQLTuning.md)
+  * [Adding a new disk](NewDisk.md)
 
-==Tuning==
-  * [ManagingAlerts Managing Alerts]
-  * [AddingLocalRules Adding Local Rules]
-  * [DisablingProcesses Disabling Processes]
-  * [BPF Filtering with BPF]
-  * [PF_RING Adjusting PF_RING for traffic]
-  * [MySQLTuning MySQL Tuning]
-  * [NewDisk Adding a new disk]
+## Tricks and Tips ##
+  * [ELSA Query Tips](ELSAQueryTips.md)
+  * [Custom ELSA Parsers](CustomELSAParsers.md)
+  * [Using Salt to manage Sensors](Salt.md)
+  * [DNS Anomaly Detection script](DNSAnomalyDetection.md)
+  * [Connecting to Sguild](ConnectingtoSguil.md)
+  * [Pcaps for Testing](Pcaps.md)
+  * [FreeNX](FreeNX.md)
+  * [Wiping the Snorby database](WipingSnorby.md)
+  * [Installing NtopNG](DeployingNtopng.md)
 
-==Tricks and Tips==
-  * [ELSAQueryTips ELSA Query Tips]
-  * [CustomELSAParsers Custom ELSA Parsers]
-  * [Salt Using Salt to manage Sensors]
-  * [DNSAnomalyDetection DNS Anomaly Detection script]
-  * [ConnectingtoSguil Connecting to Sguild]
-  * [Pcaps Pcaps for Testing]
-  * [FreeNX]
-  * [WipingSnorby Wiping the Snorby database]
-  * [DeployingNtopng Installing NtopNG]
+## Help ##
+  * [Support](Support.md)
+  * [Troubleshooting](Help.md)
+  * [FAQ](FAQ.md)
+  * [Passwords](Passwords.md)
+  * [Mailing Lists](MailingLists.md)
+  * [Help Wanted](TeamMembers.md)
 
-==Help==
-  * [Support]
-  * [Help Troubleshooting]
-  * [FAQ]
-  * [Passwords]
-  * [MailingLists Mailing Lists]
-  * [TeamMembers Help Wanted]
-
-==Known Issues / Roadmap==
-  * [2013 Issues Resolved in 2013]
-  * [2014 Issues Resolved in 2014]
-  * [Roadmap Issues Scheduled for 2015]
-  * [https://code.google.com/p/security-onion/issues/list All Known Issues]
+## Known Issues / Roadmap ##
+  * [Issues Resolved in 2013](2013.md)
+  * [Issues Resolved in 2014](2014.md)
+  * [Issues Scheduled for 2015](Roadmap.md)
+  * [All Known Issues](https://code.google.com/p/security-onion/issues/list)
