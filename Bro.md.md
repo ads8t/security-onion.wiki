@@ -1,10 +1,20 @@
  ### Description
  From https://www.bro.org/:
  > Bro is a powerful network analysis framework that is much different from the typical IDS you may know.  While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. 
+
+ #### Performance
+ In Security Onion, we compile Bro with PF_RING to allow you to spin up multiple instances to handle more traffic.
  
- #### Logs
+ #### Configuration
+ You can configure Bro via bro.local:
+
+ #### Logging
+ If you need to troubleshoot Bro, check the log file:
+ /nsm/bro/logs/reporter.log
+  
+ ##### Logs
  Bro logs are stored in `/nsm/bro/logs`.  They are consumed by [syslog-ng](syslog) and stored in [ELSA](ELSA).
- 
+
  Bro monitors your network traffic and creates logs, such as:  
  ##### conn.log
  * TCP/UDP/ICMP connections
