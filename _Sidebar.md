@@ -4,11 +4,15 @@
   * [Download/Install](Installation.md)
   * [Booting Issues](TroubleBooting.md)
   * [After Installation](PostInstallation.md)
-  * [CapME Authentication](CapMeAuthentication.md)
   * [UTC and Time Zones](TimeZones.md)
   * [Updating](Upgrade.md)
   * [VirtualBox Walkthrough](IntroductionWalkthrough.md)
   * [Videos](Videos.md)
+
+## Network Visibility ##
+  * [NIDS](NIDS.md)
+  * [Bro](Bro.md)
+  * [Full Packet Capture](Full Packet Capture.md)
 
 ## Customizing for your network ##
   * [Network Configuration](NetworkConfiguration.md)
@@ -34,8 +38,6 @@
   * [DNS Anomaly Detection script](DNSAnomalyDetection.md)
   * [Connecting to Sguild](ConnectingtoSguil.md)
   * [Pcaps for Testing](Pcaps.md)
-  * [FreeNX](FreeNX.md)
-  * [Wiping the Snorby database](WipingSnorby.md)
   * [Installing NtopNG](DeployingNtopng.md)
 
 ## Help ##
