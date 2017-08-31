@@ -12,7 +12,7 @@
 ## Network Visibility ##
   * [NIDS](NIDS.md)
   * [Bro](Bro.md)
-    * [Bro Configuration](Bro\ Configuration)
+    * [Bro Configuration](BroConfiguration)
   * [Full Packet Capture](FullPacketCapture.md)
 
 ## Customizing for your network ##
