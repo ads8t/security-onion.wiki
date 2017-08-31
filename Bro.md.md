@@ -129,3 +129,7 @@
      restart-bro
      cmd.wait:
        - name: /usr/sbin/nsm_sensor_ps-restart --only-bro
+
+##### More Information
+For more information about Bro, please see:
+[The Bro Network Security Monitor](https://www.bro.org/)
