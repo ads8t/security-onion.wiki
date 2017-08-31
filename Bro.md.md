@@ -8,6 +8,13 @@
  ### Output
  Bro writes logs to `/nsm/bro/logs` in the form of protocol.log file. 
  At the time of writing, Bro logs are consumed by [syslog-ng](syslog) and stored in [ELSA](ELSA). 
+ Examples of protocol.log file format, for more information click the logs.
+ * conn.log
+ * dns.log
+ * ftp.log
+ * http.log
+ * ssl.log
+ * notice.log
 
  ### Analysis
  Besides accessing the Bro logs in the directory shown above, you can also view the files in [ELSA](ELSA).
