@@ -10,7 +10,7 @@
  At the time of writing, Bro logs are consumed by [syslog-ng](syslog) and stored in [ELSA](ELSA). 
 
  ### Analysis
- Security Onion uses netsniff-ng to collect full packet capture in the form of pcap files.
+ Besides accessing the Bro logs in the directory shown above, you can also view the files in [ELSA](ELSA).
   
  ### Configuration
  You can configure Bro via bro.local:
