@@ -2,6 +2,15 @@
  From https://www.bro.org/:
  > Bro is a powerful network analysis framework that is much different from the typical IDS you may know.  While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. 
 
+ ### Usage
+ Security Onion uses Bro to collect session data and file extrations.
+
+ ### Output
+ Security Onion uses netsniff-ng to collect full packet capture in the form of pcap files.
+
+ ### Analysis
+ Security Onion uses netsniff-ng to collect full packet capture in the form of pcap files.
+
  ### Performance
  In Security Onion, we compile Bro with [PF_RING](https://github.com/Security-Onion-Solutions/security-onion/wiki/PF_RING) to allow you to spin up multiple Bro instances to handle more traffic.
   
